@@ -17,7 +17,7 @@ const homePageLogos = [
 const HomePage = () => {
   return (
     <div className="next-home-container">
-      <HeroBanner title="Welcome to Saiste Next" subtitle="Your gateway to next-gen accounting products" />
+      <HeroBanner title="Welcome to Saiste Next 2.0" subtitle="Your gateway to next-gen accounting products" />
       <CustomerLogos logos={homePageLogos}/>
       <div className="next-dark">
         <RowHeader title="Meet our customers" subtitle="" />
